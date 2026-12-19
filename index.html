@@ -192,11 +192,10 @@
 
     /* Hero */
     .hero {
-      display: grid;
-      grid-template-columns: 1.1fr 0.9fr;
-      gap: 44px;
-      align-items: center;
-      padding: 64px 0 56px;
+      max-width: 780px;
+      margin: 0 auto;
+      text-align: center;
+      padding: 64px 0 48px;
     }
 
     .hero-badge {
@@ -234,14 +233,15 @@
     .hero-copy {
       font-size: 1.08rem;
       color: var(--text-muted);
-      max-width: 560px;
-      margin-bottom: 26px;
+      max-width: 640px;
+      margin: 0 auto 26px;
     }
 
     .hero-actions {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
+      justify-content: center;
       gap: 12px;
       margin-bottom: 24px;
     }
@@ -327,102 +327,6 @@
     }
     .dot.cyan { background: var(--cyan); }
     .dot.amber { background: var(--amber); }
-
-    /* Interactive Message Mode Showcase */
-    .preview-card {
-      background: linear-gradient(160deg, rgba(25, 38, 68, 0.94), rgba(13, 22, 46, 0.94));
-      border: 1px solid var(--border);
-      border-radius: 28px;
-      padding: 24px;
-      box-shadow: var(--shadow-card);
-    }
-
-    .preview-head {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      margin-bottom: 14px;
-      padding-bottom: 12px;
-      border-bottom: 1px solid var(--border-subtle);
-    }
-
-    .preview-title {
-      font-weight: 800;
-      font-size: 0.98rem;
-    }
-
-    .preview-sub {
-      font-size: 0.78rem;
-      color: var(--text-soft);
-    }
-
-    .mode-tabs {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 7px;
-      margin-bottom: 16px;
-    }
-
-    .mode-tab {
-      border: 1px solid rgba(255, 255, 255, 0.14);
-      background: rgba(11, 19, 43, 0.65);
-      color: var(--text-muted);
-      font-weight: 700;
-      font-size: 0.82rem;
-      padding: 7px 12px;
-      border-radius: 999px;
-      cursor: pointer;
-      transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
-    }
-
-    .mode-tab.active {
-      background: rgba(52, 211, 153, 0.18);
-      border-color: rgba(52, 211, 153, 0.6);
-      color: #a7f3d0;
-    }
-
-    .mail-mock {
-      background: rgba(11, 19, 43, 0.72);
-      border: 1px solid var(--border-subtle);
-      border-radius: 18px;
-      padding: 18px;
-    }
-
-    .mail-row {
-      display: flex;
-      gap: 8px;
-      font-size: 0.84rem;
-      padding: 5px 0;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
-      color: var(--text-muted);
-    }
-
-    .mail-row strong {
-      color: var(--text-soft);
-      min-width: 58px;
-    }
-
-    .mail-body {
-      margin-top: 12px;
-      font-size: 0.92rem;
-      color: var(--text);
-      line-height: 1.5;
-    }
-
-    .mail-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      margin-top: 12px;
-      padding: 6px 11px;
-      border-radius: 10px;
-      background: rgba(56, 189, 248, 0.12);
-      border: 1px solid rgba(56, 189, 248, 0.3);
-      color: var(--cyan-bright);
-      font-size: 0.8rem;
-      font-weight: 700;
-    }
 
     /* Sections */
     .section {
@@ -602,6 +506,28 @@
       font-size: 0.93rem;
     }
 
+    .support-email-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 12px;
+      padding: 10px 18px;
+      border-radius: 999px;
+      border: 1px solid rgba(52, 211, 153, 0.45);
+      background: rgba(52, 211, 153, 0.14);
+      color: var(--mint-bright);
+      font-family: inherit;
+      font-size: 0.9rem;
+      font-weight: 750;
+      cursor: pointer;
+      transition: transform 0.18s ease, background 0.18s ease;
+    }
+
+    .support-email-btn:hover {
+      transform: translateY(-1px);
+      background: rgba(52, 211, 153, 0.24);
+    }
+
     /* CTA Banner */
     .cta-banner {
       margin: 44px 0 36px;
@@ -687,7 +613,7 @@
   <header>
     <div class="container">
       <nav class="nav" aria-label="Primary">
-        <a class="brand" href="hartsoft.html">
+        <a class="brand" href="index.html">
           <div class="brand-mark" aria-hidden="true">
             <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#34d399" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
               <rect x="3" y="5" width="18" height="14" rx="3" />
@@ -705,7 +631,7 @@
           <a class="nav-link" href="#features">Features</a>
           <a class="nav-link" href="#download">Download</a>
           <a class="nav-link" href="#support">Support</a>
-          <a class="nav-cta" href="hartsoft.html">&larr; All Hartsoft Apps</a>
+          <a class="nav-cta" href="index.html">&larr; All Hartsoft Apps</a>
         </div>
       </nav>
     </div>
@@ -732,43 +658,17 @@
             <span>Explore Features</span>
             <span aria-hidden="true">&#8595;</span>
           </a>
-          <a class="secondary-link" href="hartsoft.html">
+          <a class="secondary-link" href="index.html">
             <span>&larr; Hartsoft.us Home</span>
           </a>
         </div>
 
-        <div class="hero-meta">
+        <div class="hero-meta" style="justify-content:center;">
           <span><i class="dot" aria-hidden="true"></i> Plain Text &amp; Rich HTML</span>
           <span><i class="dot cyan" aria-hidden="true"></i> SSL / TLS Support</span>
           <span><i class="dot amber" aria-hidden="true"></i> Scripts &amp; Scheduled Tasks</span>
         </div>
       </div>
-
-      <!-- Interactive Mode Showcase -->
-      <aside class="preview-card" aria-label="HartMail message types preview">
-        <div class="preview-head">
-          <div>
-            <div class="preview-title">What HartMail Can Send</div>
-            <div class="preview-sub">Tap a tab to preview message styles</div>
-          </div>
-          <span class="tag amber">Windows</span>
-        </div>
-
-        <div class="mode-tabs" role="tablist" aria-label="Email format examples">
-          <button class="mode-tab active" type="button" data-mode="plain">Plain Text</button>
-          <button class="mode-tab" type="button" data-mode="html">HTML + Images</button>
-          <button class="mode-tab" type="button" data-mode="attach">Attachments</button>
-          <button class="mode-tab" type="button" data-mode="group">CC / BCC</button>
-        </div>
-
-        <div class="mail-mock">
-          <div class="mail-row"><strong>To:</strong> <span id="mailTo">team@example.com</span></div>
-          <div class="mail-row" id="mailExtraRow" style="display:none;"><strong id="mailExtraLabel">CC:</strong> <span id="mailExtra"></span></div>
-          <div class="mail-row"><strong>Subject:</strong> <span id="mailSubject">Daily Reminder</span></div>
-          <div class="mail-body" id="mailBody">Just a quick, clean plain-text note sent automatically from a Windows scheduled task.</div>
-          <div class="mail-pill" id="mailBadge">&#128274; Sent over encrypted SSL/TLS</div>
-        </div>
-      </aside>
     </section>
 
     <!-- Features -->
@@ -871,7 +771,11 @@
         </article>
         <article class="faq-card">
           <h3>Need help or have a question?</h3>
-          <p>Support is coming soon alongside the public release. Check back here for updates or visit Hartsoft.us for more apps by Jessica Hartmann.</p>
+          <p>Have a question about HartMail or want to get in touch? Reach out directly to Hartsoft support.</p>
+          <button type="button" class="support-email-btn">
+            <span aria-hidden="true">&#9993;&#65039;</span>
+            <span>Click here to email support</span>
+          </button>
         </article>
       </div>
     </section>
@@ -881,12 +785,12 @@
       <h2>More Apps &amp; Utilities from Hartsoft.us</h2>
       <p>Explore the rest of the independent Windows and Android software crafted by Jessica Hartmann.</p>
       <div class="cta-buttons">
-        <a class="primary-button" href="hartsoft.html">
+        <a class="primary-button" href="index.html">
           <span>Back to Hartsoft.us</span>
           <span aria-hidden="true">&#8594;</span>
         </a>
         <a class="secondary-link" href="hartquiz.html">HartQuiz (Windows)</a>
-        <a class="secondary-link" href="index.html">MeowPad TV (Android)</a>
+        <a class="secondary-link" href="https://meowpadtv.hartsoft.us" target="_blank" rel="noopener noreferrer">MeowPad TV (Android) &#8599;</a>
         <a class="secondary-link" href="https://hartpad.hartsoft.us/" target="_blank" rel="noopener noreferrer">HartPad &#8599;</a>
       </div>
     </section>
@@ -896,8 +800,8 @@
         <strong>HartMail</strong> by <strong>Jessica Hartmann</strong> &bull; &copy; 2026 &bull; <strong>Hartsoft.us</strong>
       </div>
       <div class="footer-links">
-        <a href="hartsoft.html">Hartsoft.us</a>
-        <a href="index.html">MeowPad TV</a>
+        <a href="index.html">Hartsoft.us</a>
+        <a href="https://meowpadtv.hartsoft.us" target="_blank" rel="noopener noreferrer">MeowPad TV</a>
         <a href="https://hartpad.hartsoft.us/" target="_blank" rel="noopener noreferrer">HartPad</a>
         <a href="hartquiz.html">HartQuiz</a>
         <a href="#support">Support</a>
@@ -907,67 +811,21 @@
 
   <script>
     (function () {
-      const modes = {
-        plain: {
-          to: "team@example.com",
-          extraLabel: "",
-          extra: "",
-          subject: "Daily Reminder",
-          body: "Just a quick, clean plain-text note sent automatically from a Windows scheduled task.",
-          badge: "\uD83D\uDD12 Sent over encrypted SSL/TLS"
-        },
-        html: {
-          to: "friends@example.com",
-          extraLabel: "",
-          extra: "",
-          subject: "Weekly Newsletter",
-          body: "Rich HTML formatting with images (linked or automatically embedded) plus a plain-text fallback for older mail apps.",
-          badge: "\uD83C\uDFA8 Multi-part HTML + Plain Text"
-        },
-        attach: {
-          to: "archive@example.com",
-          extraLabel: "",
-          extra: "",
-          subject: "Quiz Results Report",
-          body: "Includes regular file attachments and inline embedded images right inside the message body.",
-          badge: "\uD83D\uDCCE report.html & inline-logo.png"
-        },
-        group: {
-          to: "updates@example.com",
-          extraLabel: "BCC:",
-          extra: "alex@example.com, sam@example.com, +12 more",
-          subject: "Important Update",
-          body: "Copy (CC) or blind-copy (BCC) multiple recipients effortlessly—great for mailing lists and team announcements.",
-          badge: "\uD83D\uDC65 Group CC & BCC ready"
-        }
-      };
-
-      const tabs = document.querySelectorAll(".mode-tab");
-      const mailTo = document.getElementById("mailTo");
-      const mailExtraRow = document.getElementById("mailExtraRow");
-      const mailExtraLabel = document.getElementById("mailExtraLabel");
-      const mailExtra = document.getElementById("mailExtra");
-      const mailSubject = document.getElementById("mailSubject");
-      const mailBody = document.getElementById("mailBody");
-      const mailBadge = document.getElementById("mailBadge");
-
-      tabs.forEach((tab) => {
-        tab.addEventListener("click", () => {
-          const data = modes[tab.dataset.mode];
-          if (!data) return;
-          tabs.forEach((t) => t.classList.toggle("active", t === tab));
-          mailTo.textContent = data.to;
-          if (data.extra) {
-            mailExtraRow.style.display = "flex";
-            mailExtraLabel.textContent = data.extraLabel;
-            mailExtra.textContent = data.extra;
-          } else {
-            mailExtraRow.style.display = "none";
-          }
-          mailSubject.textContent = data.subject;
-          mailBody.textContent = data.body;
-          mailBadge.textContent = data.badge;
-        });
+      var u = [115,117,112,112,111,114,116];
+      var d = [104,97,114,116,115,111,102,116,46,117,115];
+      var p = [109,97,105,108,116,111,58];
+      function decode(codes) {
+        return String.fromCharCode.apply(null, codes);
+      }
+      function openSupport() {
+        var el = document.createElement("a");
+        el.href = decode(p) + decode(u) + String.fromCharCode(64) + decode(d);
+        document.body.appendChild(el);
+        el.click();
+        document.body.removeChild(el);
+      }
+      document.querySelectorAll(".support-email-btn").forEach(function (btn) {
+        btn.addEventListener("click", openSupport);
       });
     })();
   </script>
